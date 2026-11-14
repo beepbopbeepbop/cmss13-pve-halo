@@ -372,12 +372,16 @@
 	var/pick_under = pick_weight(list(/obj/item/clothing/under/marine/covenant/ruuhtian = 85, /obj/item/clothing/under/marine/covenant/ruuhtian/partial = 15))
 	new_human.equip_to_slot_or_del(new pick_under, WEAR_BODY)
 	new_human.equip_to_slot_or_del(new /obj/item/device/radio/headset/almayer/marine/covenant(new_human), WEAR_L_EAR)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/medkit/covenant/full(new_human), WEAR_L_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/tools/covenant/full(new_human), WEAR_R_STORE)
 
 /datum/equipment_preset/proc/add_jackal_basics_fullbody(mob/living/carbon/human/new_human)
 	if(!istype(new_human))
 		return
 	new_human.equip_to_slot_or_del(new /obj/item/clothing/under/marine/covenant/ruuhtian/fullbody(new_human), WEAR_BODY)
 	new_human.equip_to_slot_or_del(new /obj/item/device/radio/headset/almayer/marine/covenant(new_human), WEAR_L_EAR)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/medkit/covenant/full(new_human), WEAR_L_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/tools/covenant/full(new_human), WEAR_R_STORE)
 
 /datum/equipment_preset/proc/add_jackal_minor(mob/living/carbon/human/new_human)
 	if(!istype(new_human))

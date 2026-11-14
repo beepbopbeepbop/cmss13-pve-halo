@@ -403,6 +403,8 @@
 	var/pick_under = pick_weight(list(/obj/item/clothing/under/marine/covenant/sangheili = 70, /obj/item/clothing/under/marine/covenant/sangheili/partial = 30))
 	new_human.equip_to_slot_or_del(new pick_under, WEAR_BODY)
 	new_human.equip_to_slot_or_del(new /obj/item/device/radio/headset/almayer/marine/covenant(new_human), WEAR_L_EAR)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/medkit/covenant/full_elite(new_human), WEAR_L_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/tools/covenant/full(new_human), WEAR_R_STORE)
 
 /datum/equipment_preset/proc/add_elite_basics_fullbody(mob/living/carbon/human/new_human)
 	if(!istype(new_human))
