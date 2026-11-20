@@ -97,6 +97,8 @@
 		/obj/item/tool/covenant_tweezers,
 	)
 
+/obj/item/storage/pouch/medkit/covenant/full
+
 /obj/item/storage/pouch/medkit/covenant/full/fill_preset_inventory()
 	new /obj/item/stack/medical/bruise_pack/covenant(src)
 	new /obj/item/stack/medical/ointment/covenant(src)
@@ -107,6 +109,8 @@
 	new /obj/item/reagent_container/glass/beaker/vial/covenant_vial/tricord(src)
 	new /obj/item/reagent_container/hypospray/autoinjector/covenant/organfixer(src)
 	new /obj/item/reagent_container/hypospray/autoinjector/covenant/veinfixer(src)
+
+/obj/item/storage/pouch/medkit/covenant/full_elite
 
 /obj/item/storage/pouch/medkit/covenant/full_elite/fill_preset_inventory()
 	new /obj/item/stack/medical/bruise_pack/covenant(src)
